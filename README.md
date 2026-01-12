@@ -1,4 +1,4 @@
-# TLD Parser
+# TLD Parser kit
 
 A library to parse top-level domain (TLD) names on Solana and SVM-compatible chains via the Alternative Name Service (ANS). This library provides tools to interact with domain names, retrieve ownership details, and manage domain records.
 
@@ -12,14 +12,14 @@ A library to parse top-level domain (TLD) names on Solana and SVM-compatible cha
 ## Installation
 
 ```bash
-yarn add @onsol/tldparser
+yarn add @onsol/tldparser-kit
 ```
 
 ## Usage Examples
 
 ```typescript
 import { createSolanaRpc } from '@solana/kit';
-import { TldParser, getDomainKey, NameRecordHeader, getAllTld } from '@onsol/tldparser';
+import { TldParser, getDomainKey, NameRecordHeader, getAllTld } from '@onsol/tldparser-kit';
 
 // Constants
 const RPC_URL = 'https://api.mainnet-beta.solana.com';

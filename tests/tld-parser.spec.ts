@@ -9,8 +9,7 @@ const transport = createDefaultRpcTransport({
 
 const connection = createSolanaRpcFromTransport(transport);
 const owner =
-    '2EGGxj2qbNAJNgLCPKca8sxZYetyTjnoRspTPjzN2D67' as Address
-    ;
+    '2EGGxj2qbNAJNgLCPKca8sxZYetyTjnoRspTPjzN2D67' as Address;
 const parentAccount = '8err4ThuTiZo9LbozHAvMrzXUmyPWj9urnMo38vC6FdQ' as Address;
 const nameAccount = '6iE5btnTaan1eqfnwChLdVAyFERdn5uCVnp5GiXVg1aB' as Address;
 const parentAccountOwner = 'ANgPRMKQHgH5Snx2K3VHCvHqFmrABcjTZUrqZBzDCtfA' as Address;
